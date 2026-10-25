@@ -1,0 +1,55 @@
+# ── OS ─────────────────────────────────────────────
+.DS_Store
+.DS_Store?
+._*
+Thumbs.db
+desktop.ini
+
+# ── Python ─────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+*.egg
+
+# ── Editors ────────────────────────────────────────
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ── Production temp files ──────────────────────────
+/tmp/
+*.tmp
+*.bak
+*.orig
+
+# ── Large source assets (store separately, e.g. Google Drive) ──
+# Raw AI generation sources, full-res masters before upscale
+**/source-raw/
+**/master-raw/
+**/*.psd
+**/*.afpub
+**/*.indd
+**/*.ai
+
+# ── Local secrets / env ────────────────────────────
+.env
+.env.*
+secrets.*
+
+# ── Node (if web tooling added later) ──────────────
+node_modules/
+npm-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# ── Git LFS placeholder (PDFs tracked normally for now) ──
+# If files exceed 50 MB in future volumes, add:
+# *.pdf filter=lfs diff=lfs merge=lfs -text

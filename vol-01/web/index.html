@@ -1,0 +1,1311 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YELD — The Chronicles of Financial Markets | Solomon Von Herclestein</title>
+
+<!-- PRIMARY SEO -->
+<meta name="description" content="YELD: Chronicles of Financial Markets — the world's first finance noir graphic novel. By Solomon Von Herclestein. Brazilian sovereign bonds, Cardinal Protocol, NTN-B, wealth strategy for international investors.">
+<meta name="keywords" content="finance noir, graphic novel finance, Solomon Von Herclestein, YELD chronicles, chronicles of financial markets, NTN-B, Brazilian bonds, Tesouro IPCA, Cardinal Protocol, wealth management, old money, Wall Street, fixed income Brazil, high yield bonds, sovereign bonds, international investor, offshore structuring, family office, financial markets, investing in Brazil, renda fixa, Brazilian fixed income, IPCA, CMN 4373, finance graphic novel, financial intelligence, Avvisi Financial Intelligence, Cardinal Wealth, yield investing, emerging markets, capital allocation, private banking, wealth preservation, finance noir founder">
+<meta name="author" content="Solomon Von Herclestein">
+<meta name="robots" content="index, follow">
+
+<!-- OPEN GRAPH (WhatsApp, LinkedIn, Facebook preview) -->
+<meta property="og:type" content="website">
+<meta property="og:title" content="YELD — The Chronicles of Financial Markets">
+<meta property="og:description" content="Finance noir. The world's first financial graphic novel. Brazilian sovereign bonds yielding what Wall Street cannot offer. By Solomon Von Herclestein.">
+<meta property="og:site_name" content="YELD Chronicles">
+<meta property="og:locale" content="en_US">
+
+<!-- TWITTER CARD -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="YELD — The Chronicles of Financial Markets">
+<meta name="twitter:description" content="Finance noir. The world's first financial graphic novel. Brazilian sovereign bonds. Cardinal Protocol. By Solomon Von Herclestein.">
+<meta name="twitter:creator" content="@solomonvonherclestein">
+
+<!-- STRUCTURED DATA (Google rich results) -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "YELD: The Chronicles of Financial Markets",
+  "alternativeHeadline": "Finance Noir — Volume 1: The Return",
+  "author": {
+    "@type": "Person",
+    "name": "Solomon Von Herclestein",
+    "url": "https://www.instagram.com/solomonvonherclestein",
+    "jobTitle": "Fixed Income Specialist & Founder of Cardinal Protocol",
+    "description": "Finance noir creator, Brazilian sovereign bond specialist, founder of Cardinal Protocol. 141 financial certifications."
+  },
+  "genre": ["Finance Noir", "Graphic Novel", "Financial Intelligence"],
+  "description": "The world's first finance noir graphic novel. Chronicles of the Brazilian financial market — NTN-B, Cardinal Protocol, sovereign bonds, wealth architecture for international investors.",
+  "inLanguage": "en",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Cardinal Protocol"
+  },
+  "keywords": "finance noir, graphic novel, Solomon Von Herclestein, NTN-B, Brazilian bonds, Cardinal Protocol, wealth, old money, Wall Street, fixed income"
+}
+</script>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;0,900;1,400;1,700&family=Courier+Prime:ital,wght@0,400;0,700;1,400&family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --black: #080808;
+    --dark: #0d0d0d;
+    --panel: #111111;
+    --border: #1e1e1e;
+    --green: #00ff88;
+    --green-dim: #00cc6688;
+    --green-faint: #00ff8811;
+    --gold: #c9a84c;
+    --gold-dim: #c9a84c66;
+    --white: #e8e4d9;
+    --grey: #555;
+    --grey-light: #888;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    background: var(--black);
+    color: var(--white);
+    font-family: 'EB Garamond', serif;
+    font-size: 18px;
+    line-height: 1.7;
+    cursor: crosshair;
+    overflow-x: hidden;
+  }
+
+  /* SCANLINE OVERLAY */
+  body::before {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: repeating-linear-gradient(
+      0deg,
+      transparent,
+      transparent 2px,
+      rgba(0,0,0,0.08) 2px,
+      rgba(0,0,0,0.08) 4px
+    );
+    pointer-events: none;
+    z-index: 9999;
+  }
+
+  /* NOISE TEXTURE */
+  body::after {
+    content: '';
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    opacity: 0.025;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E");
+    pointer-events: none;
+    z-index: 9998;
+  }
+
+  /* NAV */
+  nav {
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    z-index: 100;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1.2rem 3rem;
+    border-bottom: 1px solid var(--border);
+    background: rgba(8,8,8,0.92);
+    backdrop-filter: blur(10px);
+  }
+
+  .nav-logo {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.75rem;
+    letter-spacing: 0.3em;
+    color: var(--green);
+    text-transform: uppercase;
+  }
+
+  .nav-logo span {
+    color: var(--grey);
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 2.5rem;
+    list-style: none;
+  }
+
+  .nav-links a {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.25em;
+    color: var(--grey-light);
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s;
+  }
+
+  .nav-links a:hover { color: var(--green); }
+
+  /* HERO */
+  .hero {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 8rem 3rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero-video {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.18;
+    z-index: 0;
+    pointer-events: none;
+  }
+
+  .hero-video-overlay {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to bottom, rgba(8,8,8,0.3) 0%, rgba(8,8,8,0.1) 40%, rgba(8,8,8,0.7) 85%, rgba(8,8,8,1) 100%);
+    z-index: 1;
+  }
+
+  .hero > *:not(.hero-video):not(.hero-video-overlay):not(.hero-bg) { position: relative; z-index: 2; }
+
+  .hero-bg {
+    position: absolute;
+    inset: 0;
+    background: 
+      radial-gradient(ellipse 60% 50% at 80% 50%, rgba(0,255,136,0.04) 0%, transparent 70%),
+      radial-gradient(ellipse 40% 60% at 20% 80%, rgba(201,168,76,0.03) 0%, transparent 70%);
+  }
+
+  .hero-tag {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.4em;
+    color: var(--green);
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    animation: fadeInUp 1s ease both;
+  }
+
+  .hero-tag::before {
+    content: '';
+    display: block;
+    width: 40px;
+    height: 1px;
+    background: var(--green);
+  }
+
+  .hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(3.5rem, 8vw, 7rem);
+    font-weight: 900;
+    line-height: 0.95;
+    letter-spacing: -0.02em;
+    margin-bottom: 1rem;
+    animation: fadeInUp 1s ease 0.1s both;
+  }
+
+  .hero-title .accent {
+    color: var(--green);
+    font-style: italic;
+  }
+
+  .hero-subtitle {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.35em;
+    color: var(--grey);
+    text-transform: uppercase;
+    margin-bottom: 3rem;
+    animation: fadeInUp 1s ease 0.2s both;
+  }
+
+  .hero-desc {
+    max-width: 520px;
+    font-size: 1.1rem;
+    color: #aaa;
+    line-height: 1.8;
+    margin-bottom: 3rem;
+    font-style: italic;
+    animation: fadeInUp 1s ease 0.3s both;
+  }
+
+  .hero-cta {
+    display: flex;
+    gap: 1.5rem;
+    flex-wrap: wrap;
+    animation: fadeInUp 1s ease 0.4s both;
+  }
+
+  .btn-primary {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--black);
+    background: var(--green);
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    transition: all 0.3s;
+    clip-path: polygon(8px 0%, 100% 0%, calc(100% - 8px) 100%, 0% 100%);
+  }
+
+  .btn-primary:hover {
+    background: #00ffaa;
+    transform: translateY(-2px);
+  }
+
+  .btn-ghost {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.7rem;
+    letter-spacing: 0.3em;
+    text-transform: uppercase;
+    color: var(--white);
+    border: 1px solid var(--border);
+    padding: 1rem 2.5rem;
+    text-decoration: none;
+    transition: all 0.3s;
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--gold);
+    color: var(--gold);
+  }
+
+  /* TERMINAL BLOCK */
+  .terminal-float {
+    position: absolute;
+    right: 3rem;
+    top: 50%;
+    transform: translateY(-50%);
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.65rem;
+    color: var(--green);
+    opacity: 0.4;
+    line-height: 2;
+    letter-spacing: 0.1em;
+    animation: fadeIn 2s ease 1s both;
+    user-select: none;
+  }
+
+  /* SCROLLING TICKER */
+  .ticker {
+    background: var(--panel);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+    padding: 0.7rem 0;
+  }
+
+  .ticker-track {
+    display: flex;
+    gap: 0;
+    animation: ticker 30s linear infinite;
+    white-space: nowrap;
+  }
+
+  .ticker-item {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--grey);
+    padding: 0 3rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .ticker-item .up { color: var(--green); }
+  .ticker-item .label { color: var(--grey-light); }
+
+  /* SECTION BASE */
+  section {
+    padding: 7rem 3rem;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .section-tag {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.4em;
+    color: var(--green);
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .section-tag::before {
+    content: '';
+    display: block;
+    width: 30px;
+    height: 1px;
+    background: var(--green);
+  }
+
+  .section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(2rem, 4vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+  }
+
+  /* ABOUT / DOCTRINE */
+  .doctrine {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 7rem 3rem;
+  }
+
+  .doctrine-text p {
+    color: #999;
+    margin-bottom: 1.5rem;
+    font-size: 1.05rem;
+  }
+
+  .doctrine-text p strong {
+    color: var(--white);
+    font-weight: 500;
+  }
+
+  .doctrine-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5px;
+    background: var(--border);
+  }
+
+  .stat-cell {
+    background: var(--panel);
+    padding: 2rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .stat-cell::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0;
+    width: 3px;
+    height: 100%;
+    background: var(--green);
+    opacity: 0;
+    transition: opacity 0.3s;
+  }
+
+  .stat-cell:hover::before { opacity: 1; }
+
+  .stat-num {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 900;
+    color: var(--green);
+    line-height: 1;
+    margin-bottom: 0.3rem;
+  }
+
+  .stat-label {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--grey);
+    text-transform: uppercase;
+  }
+
+  /* EPISODES */
+  .episodes-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    max-width: 600px;
+    gap: 1.5px;
+    background: var(--border);
+    margin-top: 3rem;
+  }
+
+  .episode-card {
+    background: var(--panel);
+    padding: 2.5rem;
+    transition: background 0.3s;
+    position: relative;
+    overflow: hidden;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+  }
+
+  .episode-card::after {
+    content: '';
+    position: absolute;
+    bottom: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--green), transparent);
+    transform: scaleX(0);
+    transform-origin: left;
+    transition: transform 0.4s ease;
+  }
+
+  .episode-card:hover::after { transform: scaleX(1); }
+  .episode-card:hover { background: #141414; }
+
+  .ep-num {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.3em;
+    color: var(--green);
+    margin-bottom: 1.5rem;
+  }
+
+  .ep-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.3rem;
+    font-weight: 700;
+    margin-bottom: 1rem;
+    line-height: 1.2;
+  }
+
+  .ep-desc {
+    font-size: 0.9rem;
+    color: var(--grey-light);
+    line-height: 1.6;
+    font-style: italic;
+  }
+
+  .ep-status {
+    display: inline-block;
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.55rem;
+    letter-spacing: 0.2em;
+    padding: 0.3rem 0.8rem;
+    margin-top: 1.5rem;
+    text-transform: uppercase;
+  }
+
+  .ep-status.live {
+    background: var(--green-faint);
+    color: var(--green);
+    border: 1px solid var(--green-dim);
+  }
+
+  .ep-status.classified {
+    background: #ffffff08;
+    color: var(--grey);
+    border: 1px solid var(--border);
+  }
+
+  /* CARDINAL PROTOCOL */
+  .protocol-section {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    padding: 5rem 3rem;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .protocol-section::before {
+    content: 'CARDINAL PROTOCOL';
+    position: absolute;
+    top: 2rem; right: 2rem;
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.55rem;
+    letter-spacing: 0.4em;
+    color: var(--border);
+  }
+
+  .protocol-grid {
+    display: grid;
+    grid-template-columns: 1.2fr 1fr;
+    gap: 5rem;
+    align-items: start;
+  }
+
+  .protocol-layers {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5px;
+    background: var(--border);
+  }
+
+  .layer {
+    background: var(--dark);
+    padding: 1.8rem 2rem;
+    display: flex;
+    gap: 1.5rem;
+    align-items: flex-start;
+    transition: background 0.3s;
+  }
+
+  .layer:hover { background: #161616; }
+
+  .layer-num {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.6rem;
+    letter-spacing: 0.2em;
+    color: var(--green);
+    opacity: 0.6;
+    padding-top: 0.2rem;
+    flex-shrink: 0;
+  }
+
+  .layer-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.4rem;
+  }
+
+  .layer-desc {
+    font-size: 0.85rem;
+    color: var(--grey-light);
+    font-style: italic;
+  }
+
+  .protocol-text .section-title {
+    margin-bottom: 1.5rem;
+  }
+
+  .protocol-text p {
+    color: #999;
+    font-size: 1rem;
+    margin-bottom: 1.2rem;
+  }
+
+  .yield-highlight {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    font-weight: 900;
+    color: var(--green);
+    line-height: 1;
+    margin: 2rem 0;
+  }
+
+  .yield-highlight span {
+    font-size: 1rem;
+    color: var(--grey);
+    font-family: 'Courier Prime', monospace;
+    letter-spacing: 0.2em;
+    display: block;
+    margin-top: 0.5rem;
+  }
+
+  /* MANIFESTO */
+  .manifesto {
+    text-align: center;
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 7rem 3rem;
+  }
+
+  .manifesto blockquote {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(1.5rem, 3vw, 2.2rem);
+    font-style: italic;
+    line-height: 1.4;
+    color: var(--white);
+    margin-bottom: 2rem;
+    position: relative;
+  }
+
+  .manifesto blockquote::before {
+    content: '"';
+    font-size: 8rem;
+    color: var(--green);
+    opacity: 0.15;
+    position: absolute;
+    top: -2rem; left: -2rem;
+    font-family: 'Playfair Display', serif;
+    line-height: 1;
+  }
+
+  .manifesto cite {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    color: var(--grey);
+    text-transform: uppercase;
+    font-style: normal;
+  }
+
+  /* FULL WIDTH DIVIDERS */
+  .divider {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--border), transparent);
+  }
+
+  .divider-green {
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, var(--green-dim), transparent);
+    opacity: 0.4;
+  }
+
+  /* CONTACT / DM */
+  .contact-section {
+    background: var(--dark);
+    border-top: 1px solid var(--border);
+    border-bottom: 1px solid var(--border);
+    padding: 6rem 3rem;
+  }
+
+  .contact-inner {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 5rem;
+    align-items: center;
+  }
+
+  .keywords {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.8rem;
+    margin-top: 2rem;
+  }
+
+  .keyword {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.3em;
+    color: var(--green);
+    border: 1px solid var(--green-dim);
+    padding: 0.6rem 1.2rem;
+    text-transform: uppercase;
+    background: var(--green-faint);
+    cursor: pointer;
+    transition: all 0.2s;
+  }
+
+  .keyword:hover {
+    background: var(--green);
+    color: var(--black);
+  }
+
+  .contact-form-note {
+    font-size: 0.95rem;
+    color: var(--grey-light);
+    font-style: italic;
+    line-height: 1.8;
+  }
+
+  .contact-links {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 2rem;
+  }
+
+  .contact-link {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.65rem;
+    letter-spacing: 0.2em;
+    color: var(--grey-light);
+    text-decoration: none;
+    text-transform: uppercase;
+    transition: color 0.3s;
+    padding-bottom: 1rem;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .contact-link:hover { color: var(--white); }
+  .contact-link .arrow { color: var(--green); }
+
+  /* FOOTER */
+  footer {
+    padding: 3rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+
+  .footer-logo {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    font-weight: 900;
+    letter-spacing: -0.02em;
+  }
+
+  .footer-logo .accent { color: var(--green); }
+
+  .footer-copy {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.55rem;
+    letter-spacing: 0.2em;
+    color: var(--grey);
+    text-transform: uppercase;
+  }
+
+  /* ANIMATIONS */
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+
+  @keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @keyframes ticker {
+    from { transform: translateX(0); }
+    to { transform: translateX(-50%); }
+  }
+
+  @keyframes blink {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0; }
+  }
+
+  @keyframes glitch {
+    0% { clip-path: inset(0 0 95% 0); transform: translate(-2px, 0); }
+    10% { clip-path: inset(30% 0 50% 0); transform: translate(2px, 0); }
+    20% { clip-path: inset(80% 0 5% 0); transform: translate(-2px, 0); }
+    30% { clip-path: inset(10% 0 85% 0); transform: translate(0, 0); }
+    40% { clip-path: inset(50% 0 30% 0); transform: translate(2px, 0); }
+    100% { clip-path: inset(0 0 100% 0); transform: translate(0, 0); }
+  }
+
+  .cursor-blink {
+    display: inline-block;
+    width: 10px;
+    height: 1.1em;
+    background: var(--green);
+    vertical-align: middle;
+    margin-left: 4px;
+    animation: blink 1s step-end infinite;
+  }
+
+  /* AUDIO PLAYER */
+  .audio-bar {
+    position: fixed;
+    bottom: 2rem;
+    right: 2rem;
+    z-index: 200;
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    background: rgba(8,8,8,0.95);
+    border: 1px solid var(--border);
+    padding: 0.8rem 1.2rem;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s;
+  }
+
+  .audio-bar:hover {
+    border-color: var(--green-dim);
+  }
+
+  .audio-btn {
+    background: none;
+    border: none;
+    cursor: pointer;
+    color: var(--green);
+    font-size: 1rem;
+    padding: 0;
+    width: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity 0.2s;
+  }
+
+  .audio-btn:hover { opacity: 0.7; }
+
+  .audio-info {
+    display: flex;
+    flex-direction: column;
+    gap: 0.15rem;
+  }
+
+  .audio-title {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.55rem;
+    letter-spacing: 0.2em;
+    color: var(--white);
+    text-transform: uppercase;
+  }
+
+  .audio-artist {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.5rem;
+    letter-spacing: 0.15em;
+    color: var(--grey);
+    text-transform: uppercase;
+  }
+
+  .audio-progress {
+    width: 80px;
+    height: 1px;
+    background: var(--border);
+    position: relative;
+    cursor: pointer;
+  }
+
+  .audio-progress-fill {
+    height: 100%;
+    background: var(--green);
+    width: 0%;
+    transition: width 0.5s linear;
+  }
+
+  .audio-vol {
+    font-family: 'Courier Prime', monospace;
+    font-size: 0.5rem;
+    color: var(--grey);
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    transition: color 0.2s;
+  }
+
+  .audio-vol:hover { color: var(--green); }
+
+  .audio-visualizer {
+    display: flex;
+    align-items: flex-end;
+    gap: 2px;
+    height: 14px;
+  }
+
+  .audio-bar-vis {
+    width: 2px;
+    background: var(--green);
+    opacity: 0.6;
+    border-radius: 1px;
+  }
+
+  .audio-bar-vis:nth-child(1) { animation: vis 0.8s ease infinite alternate; height: 4px; }
+  .audio-bar-vis:nth-child(2) { animation: vis 0.6s ease 0.1s infinite alternate; height: 8px; }
+  .audio-bar-vis:nth-child(3) { animation: vis 1s ease 0.2s infinite alternate; height: 12px; }
+  .audio-bar-vis:nth-child(4) { animation: vis 0.7s ease 0.05s infinite alternate; height: 6px; }
+  .audio-bar-vis:nth-child(5) { animation: vis 0.9s ease 0.15s infinite alternate; height: 10px; }
+
+  .audio-bar-vis.paused { animation: none; height: 2px !important; }
+
+  @keyframes vis {
+    from { transform: scaleY(0.3); opacity: 0.4; }
+    to { transform: scaleY(1); opacity: 0.8; }
+  }
+
+  /* RESPONSIVE */
+  @media (max-width: 900px) {
+    nav { padding: 1rem 1.5rem; }
+    .nav-links { display: none; }
+    .hero { padding: 7rem 1.5rem 3rem; }
+    .terminal-float { display: none; }
+    section { padding: 4rem 1.5rem; }
+    .doctrine { grid-template-columns: 1fr; gap: 3rem; padding: 4rem 1.5rem; }
+    .episodes-grid { grid-template-columns: 1fr; }
+    .protocol-grid { grid-template-columns: 1fr; gap: 3rem; }
+    .contact-inner { grid-template-columns: 1fr; gap: 3rem; }
+    footer { flex-direction: column; gap: 1rem; text-align: center; padding: 2rem 1.5rem; }
+    .protocol-section { padding: 3rem 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">YELD<span> / CHRONICLES OF FINANCIAL MARKETS</span></div>
+  <ul class="nav-links">
+    <li><a href="#episodes">Episodes</a></li>
+    <li><a href="#protocol">Cardinal Protocol</a></li>
+    <li><a href="#about">The Strategist</a></li>
+    <li><a href="#access">Access</a></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero" style="max-width:100%; padding-top: 9rem;">
+  <video class="hero-video" autoplay muted loop playsinline>
+    <source src="hero.mp4" type="video/mp4">
+  </video>
+  <div class="hero-video-overlay"></div>
+  <div class="hero-bg"></div>
+
+  <div class="hero-tag">Classified Intelligence Series</div>
+
+  <h1 class="hero-title">
+    YELD<br>
+    <span class="accent">Chronicles</span>
+  </h1>
+
+  <p class="hero-subtitle">The Chronicles of Financial Markets — Est. 2025</p>
+
+  <p class="hero-desc">
+    Not investment advice. Not a newsletter. A field report from inside the system — where the real returns are kept out of sight, and access is the asset.
+  </p>
+
+  <div class="hero-cta">
+    <a href="vol01.html" class="btn-primary">Read Vol. 01</a>
+    <a href="#protocol" class="btn-ghost">Cardinal Protocol</a>
+  </div>
+
+  <div class="terminal-float">
+    ACCESS GRANTED<br>
+    HERCLESTEIN DIRECTIVE<br>
+    LEVEL OMEGA<br>
+    ─────────────────<br>
+    NTN-B SPREAD: +12.4%<br>
+    CMN 4.373: ACTIVE<br>
+    POSITION: LONG BRAZIL<br>
+    ─────────────────<br>
+    CLEARANCE: CARDINAL<br>
+    STATUS: OPERATIONAL<br>
+    <span style="opacity:0.5">▌</span>
+  </div>
+</section>
+
+<!-- TICKER -->
+<div class="ticker">
+  <div class="ticker-track">
+    <span class="ticker-item"><span class="label">NTN-B 2035</span> <span class="up">IPCA + 6.84%</span></span>
+    <span class="ticker-item"><span class="label">IMA-B5</span> <span class="up">▲ 14.2% a.a.</span></span>
+    <span class="ticker-item"><span class="label">TESOURO DIRETO</span> <span class="up">RESTRICTED ACCESS</span></span>
+    <span class="ticker-item"><span class="label">CMN 4.373</span> <span class="up">ACTIVE</span></span>
+    <span class="ticker-item"><span class="label">US TREASURY 10Y</span> <span style="color:#ff6b6b">4.2%</span></span>
+    <span class="ticker-item"><span class="label">SPREAD BRASIL</span> <span class="up">+1040bps</span></span>
+    <span class="ticker-item"><span class="label">CARDINAL PROTOCOL</span> <span class="up">OPERATIONAL</span></span>
+    <!-- repeat for seamless loop -->
+    <span class="ticker-item"><span class="label">NTN-B 2035</span> <span class="up">IPCA + 6.84%</span></span>
+    <span class="ticker-item"><span class="label">IMA-B5</span> <span class="up">▲ 14.2% a.a.</span></span>
+    <span class="ticker-item"><span class="label">TESOURO DIRETO</span> <span class="up">RESTRICTED ACCESS</span></span>
+    <span class="ticker-item"><span class="label">CMN 4.373</span> <span class="up">ACTIVE</span></span>
+    <span class="ticker-item"><span class="label">US TREASURY 10Y</span> <span style="color:#ff6b6b">4.2%</span></span>
+    <span class="ticker-item"><span class="label">SPREAD BRASIL</span> <span class="up">+1040bps</span></span>
+    <span class="ticker-item"><span class="label">CARDINAL PROTOCOL</span> <span class="up">OPERATIONAL</span></span>
+  </div>
+</div>
+
+<!-- MANIFESTO -->
+<div class="manifesto">
+  <blockquote>
+    The yield was always there. You simply didn't have the right coordinates.
+  </blockquote>
+  <cite>— Solomon Von Herclestein, Vol. 01</cite>
+</div>
+
+<div class="divider"></div>
+
+<!-- EPISODES -->
+<section id="episodes">
+  <div class="section-tag">Intelligence Files</div>
+  <h2 class="section-title">The Chronicles</h2>
+
+  <div class="episodes-grid">
+
+    <a class="episode-card" href="vol01.html">
+      <div class="ep-num">FILE // 001</div>
+      <h3 class="ep-title">The Network. The Comissão. The Bonds.</h3>
+      <p class="ep-desc">Valentim has a yacht named after his daughter. She works in Switzerland now. He's eating presunto and pretending not to hear about NTN-B. He hears everything.</p>
+      <span class="ep-status live">Available Now</span>
+    </a>
+
+  </div>
+</section>
+
+<div class="divider-green"></div>
+
+<!-- CARDINAL PROTOCOL -->
+<div class="protocol-section" id="protocol" style="margin: 0;">
+  <div class="protocol-grid" style="max-width:1200px; margin:0 auto;">
+
+    <div class="protocol-text">
+      <div class="section-tag">The Structure</div>
+      <h2 class="section-title">Cardinal Protocol</h2>
+
+      <p>Brazilian sovereign bonds yield what developed markets cannot offer. The gap is not temporary. It is structural, legal, and inaccessible to most international investors — by design.</p>
+
+      <p>Cardinal Protocol exists to close that gap. For family offices, athletes, and high-net-worth individuals who understand that the most valuable information is the kind that doesn't circulate.</p>
+
+      <div class="yield-highlight">
+        IPCA +6.8%
+        <span>Brazilian Government Bonds // NTN-B Series</span>
+      </div>
+
+      <p style="font-size:0.8rem; color: var(--grey); font-family: 'Courier Prime', monospace; letter-spacing:0.1em;">
+        For accredited international investors under CMN Resolution 4.373. Not available via retail channels. DM: CARDINAL
+      </p>
+    </div>
+
+    <div>
+      <div class="protocol-layers">
+        <div class="layer">
+          <div class="layer-num">L.01</div>
+          <div>
+            <div class="layer-title">Entry Position</div>
+            <div class="layer-desc">Direct allocation to Brazilian government bonds. NTN-B / IMA-B5 series. Inflation-linked, sovereign-backed, high real yield.</div>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="layer-num">L.02</div>
+          <div>
+            <div class="layer-title">Offshore Structuring</div>
+            <div class="layer-desc">Delaware LLC or trust formation. Tax-efficient vehicle for international capital deployment into Brazilian instruments.</div>
+          </div>
+        </div>
+        <div class="layer">
+          <div class="layer-num">L.03</div>
+          <div>
+            <div class="layer-title">Family Office Management</div>
+            <div class="layer-desc">Full portfolio oversight. Multi-generation wealth architecture. The Herclestein Endowment Framework applied to private capital.</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ABOUT -->
+<div class="doctrine" id="about">
+  <div class="doctrine-text">
+    <div class="section-tag">The Strategist</div>
+    <h2 class="section-title">Solomon Von Herclestein</h2>
+
+    <p>Fixed income specialist. Founder of Cardinal Protocol. Trained in financial crimes under UN and Interpol frameworks. Operator of a family investment bank.</p>
+
+    <p><em>Yeld — The Chronicles of Financial Markets</em> is his field report from the inside of a system that does not advertise its best returns.</p>
+  </div>
+
+  <div class="doctrine-stats">
+    <div class="stat-cell">
+      <div class="stat-num">6.8%</div>
+      <div class="stat-label">Real Yield // NTN-B</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">33K</div>
+      <div class="stat-label">Instagram Following</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">4.373</div>
+      <div class="stat-label">CMN Resolution</div>
+    </div>
+    <div class="stat-cell">
+      <div class="stat-num">L.Ω</div>
+      <div class="stat-label">Herclestein Directive</div>
+    </div>
+  </div>
+</div>
+
+<div class="divider"></div>
+
+<!-- CONTACT -->
+<div class="contact-section" id="access">
+  <div class="contact-inner">
+
+    <div>
+      <div class="section-tag">Access Protocol</div>
+      <h2 class="section-title" style="font-size: 2.5rem;">DM the keyword.<br>The rest follows.</h2>
+
+      <p class="contact-form-note" style="margin-top:1.5rem;">
+        No forms. No funnels. No automated sequences. Send the keyword that corresponds to your situation via Instagram or LinkedIn DM. A human responds. That human is me.
+      </p>
+
+      <div class="keywords">
+        <span class="keyword">CLASS</span>
+        <span class="keyword">BRAZIL</span>
+        <span class="keyword">CARDINAL</span>
+        <span class="keyword">ATHLETE</span>
+        <span class="keyword">GOOGLE</span>
+      </div>
+    </div>
+
+    <div>
+      <div class="contact-links">
+        <a href="#" class="contact-link">
+          <span class="arrow">→</span>
+          <span>Instagram // @cardinalwealthdevelopment</span>
+        </a>
+        <a href="#" class="contact-link">
+          <span class="arrow">→</span>
+          <span>LinkedIn // Cardinal Wealth Development</span>
+        </a>
+        <a href="#" class="contact-link">
+          <span class="arrow">→</span>
+          <span>Substack // Yeld: Chronicles</span>
+        </a>
+        <a href="#" class="contact-link">
+          <span class="arrow">→</span>
+          <span>YouTube // Investing in Brazil</span>
+        </a>
+        <a href="#" class="contact-link">
+          <span class="arrow">→</span>
+          <span>Podcast // Avvisi Financial Intelligence</span>
+        </a>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">YELD<span class="accent">.</span></div>
+  <div class="footer-copy">
+    © 2025 Cardinal Protocol — Solomon Von Herclestein<br>
+    Not investment advice. For accredited investors only.
+  </div>
+  <div style="font-family:'Courier Prime',monospace; font-size:0.55rem; letter-spacing:0.2em; color:var(--grey);">
+    HERCLESTEIN DIRECTIVE // LEVEL OMEGA<span class="cursor-blink"></span>
+  </div>
+</footer>
+
+<!-- YOUTUBE AUDIO PLAYER -->
+<div id="yt-player-container" style="position:fixed; bottom:-9999px; left:-9999px; width:1px; height:1px; overflow:hidden;">
+  <div id="yt-player"></div>
+</div>
+
+<div class="audio-bar" id="audio-bar">
+  <button class="audio-btn" id="audio-toggle" title="Play / Pause">
+    <svg id="icon-play" width="14" height="14" viewBox="0 0 14 14" fill="currentColor">
+      <polygon points="3,1 13,7 3,13"/>
+    </svg>
+    <svg id="icon-pause" width="14" height="14" viewBox="0 0 14 14" fill="currentColor" style="display:none">
+      <rect x="2" y="1" width="4" height="12"/>
+      <rect x="8" y="1" width="4" height="12"/>
+    </svg>
+  </button>
+
+  <div class="audio-visualizer">
+    <div class="audio-bar-vis paused" id="vis1"></div>
+    <div class="audio-bar-vis paused" id="vis2"></div>
+    <div class="audio-bar-vis paused" id="vis3"></div>
+    <div class="audio-bar-vis paused" id="vis4"></div>
+    <div class="audio-bar-vis paused" id="vis5"></div>
+  </div>
+
+  <div class="audio-info">
+    <div class="audio-title">First We Take Manhattan</div>
+    <div class="audio-artist">Leonard Cohen</div>
+  </div>
+
+  <div class="audio-progress" id="progress-bar">
+    <div class="audio-progress-fill" id="progress-fill"></div>
+  </div>
+
+  <div class="audio-vol" id="vol-toggle" title="Toggle mute">VOL</div>
+</div>
+
+<script>
+  var player;
+  var isPlaying = false;
+  var isMuted = false;
+  var progressInterval;
+
+  // Load YouTube IFrame API
+  var tag = document.createElement('script');
+  tag.src = "https://www.youtube.com/iframe_api";
+  document.head.appendChild(tag);
+
+  window.onYouTubeIframeAPIReady = function() {
+    player = new YT.Player('yt-player', {
+      height: '1',
+      width: '1',
+      videoId: 'JTTC_fD598A',
+      playerVars: {
+        autoplay: 0,
+        controls: 0,
+        loop: 1,
+        playlist: 'JTTC_fD598A',
+        modestbranding: 1,
+        rel: 0
+      },
+      events: {
+        onReady: function(e) {
+          e.target.setVolume(35);
+        },
+        onStateChange: function(e) {
+          if (e.data === YT.PlayerState.PLAYING) {
+            setPlaying(true);
+          } else if (e.data === YT.PlayerState.PAUSED || e.data === YT.PlayerState.ENDED) {
+            setPlaying(false);
+          }
+        }
+      }
+    });
+  };
+
+  function setPlaying(state) {
+    isPlaying = state;
+    document.getElementById('icon-play').style.display = state ? 'none' : 'block';
+    document.getElementById('icon-pause').style.display = state ? 'block' : 'none';
+    var visBars = document.querySelectorAll('.audio-bar-vis');
+    visBars.forEach(function(b) { b.classList.toggle('paused', !state); });
+
+    if (state) {
+      progressInterval = setInterval(updateProgress, 500);
+    } else {
+      clearInterval(progressInterval);
+    }
+  }
+
+  function updateProgress() {
+    if (player && player.getDuration) {
+      var pct = (player.getCurrentTime() / player.getDuration()) * 100;
+      document.getElementById('progress-fill').style.width = pct + '%';
+    }
+  }
+
+  document.getElementById('audio-toggle').addEventListener('click', function() {
+    if (!player) return;
+    if (isPlaying) {
+      player.pauseVideo();
+    } else {
+      player.playVideo();
+    }
+  });
+
+  document.getElementById('progress-bar').addEventListener('click', function(e) {
+    if (!player || !player.getDuration) return;
+    var rect = this.getBoundingClientRect();
+    var pct = (e.clientX - rect.left) / rect.width;
+    player.seekTo(pct * player.getDuration(), true);
+  });
+
+  document.getElementById('vol-toggle').addEventListener('click', function() {
+    if (!player) return;
+    isMuted = !isMuted;
+    isMuted ? player.mute() : player.unMute();
+    this.style.color = isMuted ? 'var(--grey)' : 'var(--green)';
+  });
+
+  // Autoplay on first user interaction
+  document.addEventListener('click', function() {
+    if (player && !isPlaying) {
+      player.playVideo();
+    }
+  }, { once: true });
+</script>
+
+</body>
+</html>

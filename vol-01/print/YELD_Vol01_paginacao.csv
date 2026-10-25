@@ -1,0 +1,81 @@
+﻿pagina;lado;espelho;secao;item;status;fonte_arte;ppi_efetivo;ampliar_x_para_300ppi;pendencia
+1;recto (direita);1;Pre-textuais;Falsa folha de rosto;novo;;;;
+2;verso (esquerda);2-3;Pre-textuais;Verso em branco;novo;;;;
+3;recto (direita);2-3;Pre-textuais;Folha de rosto;novo;;;;"Definir titulo/subtitulo unicos: capa diz ""Chronicles of the Financial Market / Project Cardinal - Vol. 1""; site diz ""Chronicles of Financial Markets"" e ""Vol. 01: The Return""."
+4;verso (esquerda);4-5;Pre-textuais;Creditos + aviso de ficcao/riscos (rascunho);novo;;;;Preencher ISBN (CBL), editor/CNPJ, ficha catalografica. Aviso de ficcao/riscos e RASCUNHO: revisar com advogado.
+5;recto (direita);4-5;Quadrinho;Pagina-manifesto / titulo (arte);arte;page-02.jpg;122;2.5;"Pagina-manifesto: afirma ""not education / not entertainment / this is documentation"", ""the character exists"", ""numbers are verified"", ""protocol is operational"" - contradiz o aviso de ficcao. Reescrever. ""12%"" difere de 12,09% (outras paginas). Tem data-base (February 2026): manter. Resolucao efetiva ~122 ppi no tamanho final (alvo 300): ampliar ~2.5x."
+6;verso (esquerda);6-7;Quadrinho;Silhueta diante da tela (arte);arte;page-03.jpg;159;1.9;Resolucao efetiva ~159 ppi no tamanho final (alvo 300): ampliar ~1.9x.
+7;recto (direita);6-7;Quadrinho;Credenciais (arte);arte;page-04.jpg;157;1.9;"Logos UNODC / INTERPOL / ANBIMA / ANCORD + ""VERIFICATION OK"": trocar por texto (certificacoes em lista) para evitar uso de emblemas institucionais. Resolucao efetiva ~157 ppi no tamanho final (alvo 300): ampliar ~1.9x."
+8;verso (esquerda);8-9;Quadrinho;Accessing file (arte);arte;page-05.jpg;158;1.9;Resolucao efetiva ~158 ppi no tamanho final (alvo 300): ampliar ~1.9x.
+9;recto (direita);8-9;Quadrinho;Retrato (arte);arte;page-06.jpg;153;2.0;Resolucao efetiva ~153 ppi no tamanho final (alvo 300): ampliar ~2.0x.
+10;verso (esquerda);10-11;Quadrinho;"Olho / ""it found you"" (arte)";arte;page-07.jpg;116;2.6;Resolucao efetiva ~116 ppi no tamanho final (alvo 300): ampliar ~2.6x.
+11;recto (direita);10-11;Quadrinho;"Olho / ""it found you"" (arte) (cont.)";arte;page-07.jpg;116;2.6;Resolucao efetiva ~116 ppi no tamanho final (alvo 300): ampliar ~2.6x.
+12;verso (esquerda);12-13;Quadrinho;Sao Paulo (arte);arte;page-08.jpg;162;1.9;"""Sao Paulo, 2049"" (sem til) e ano nao bate com a historia (2026). Lettering embutido na imagem. Resolucao efetiva ~162 ppi no tamanho final (alvo 300): ampliar ~1.9x."
+13;recto (direita);12-13;Quadrinho;Respiro (paridade de espelho);novo;;;;Pagina extra para que o proximo espelho caia em verso/recto corretos. Usar citacao ou arte extra.
+14;verso (esquerda);14-15;Quadrinho;Torre Raphaella - triptico (arte);arte;page-09.jpg;143;2.1;Composicao 1,86:1 (mais larga que 3:2): recompor/recortar para 3:2 ou aceitar faixas. Resolucao efetiva ~143 ppi no tamanho final (alvo 300): ampliar ~2.1x.
+15;recto (direita);14-15;Quadrinho;Torre Raphaella - triptico (arte) (cont.);arte;page-09.jpg;143;2.1;Composicao 1,86:1 (mais larga que 3:2): recompor/recortar para 3:2 ou aceitar faixas. Resolucao efetiva ~143 ppi no tamanho final (alvo 300): ampliar ~2.1x.
+16;verso (esquerda);16-17;Quadrinho;Retorno da Europa (arte);arte;page-10.jpg;114;2.6;Resolucao efetiva ~114 ppi no tamanho final (alvo 300): ampliar ~2.6x.
+17;recto (direita);16-17;Quadrinho;Retorno da Europa (arte) (cont.);arte;page-10.jpg;114;2.6;Resolucao efetiva ~114 ppi no tamanho final (alvo 300): ampliar ~2.6x.
+18;verso (esquerda);18-19;Quadrinho;Accessing archive (arte);arte;page-11.jpg;162;1.9;Resolucao efetiva ~162 ppi no tamanho final (alvo 300): ampliar ~1.9x.
+19;recto (direita);18-19;Quadrinho;Mapa-mundi / piano (arte);arte;page-12.jpg;122;2.5;Resolucao efetiva ~122 ppi no tamanho final (alvo 300): ampliar ~2.5x.
+20;verso (esquerda);20-21;Quadrinho;Voz do pai (arte);arte;page-13.jpg;156;1.9;Resolucao efetiva ~156 ppi no tamanho final (alvo 300): ampliar ~1.9x.
+21;recto (direita);20-21;Quadrinho;Respiro (paridade de espelho);novo;;;;Pagina extra para que o proximo espelho caia em verso/recto corretos. Usar citacao ou arte extra.
+22;verso (esquerda);22-23;Quadrinho;Shadow capital networks (arte);arte;page-14.jpg;148;2.0;Composicao 1,78:1 (mais larga que 3:2): recompor/recortar para 3:2 ou aceitar faixas. Resolucao efetiva ~148 ppi no tamanho final (alvo 300): ampliar ~2.0x.
+23;recto (direita);22-23;Quadrinho;Shadow capital networks (arte) (cont.);arte;page-14.jpg;148;2.0;Composicao 1,78:1 (mais larga que 3:2): recompor/recortar para 3:2 ou aceitar faixas. Resolucao efetiva ~148 ppi no tamanho final (alvo 300): ampliar ~2.0x.
+24;verso (esquerda);24-25;Quadrinho;Sovereign bond allocation (arte);arte;page-15.jpg;122;2.5;Resolucao efetiva ~122 ppi no tamanho final (alvo 300): ampliar ~2.5x.
+25;recto (direita);24-25;Quadrinho;Sovereign bond allocation (arte) (cont.);arte;page-15.jpg;122;2.5;Resolucao efetiva ~122 ppi no tamanho final (alvo 300): ampliar ~2.5x.
+26;verso (esquerda);26-27;Quadrinho;Compliance green (arte);arte;page-16.jpg;117;2.6;"Selos ""CVM"" e ""BACEN"" + ""COMPLIANCE: VERIFIED/GREEN"" dentro da arte: emblemas de orgaos reguladores sugerem endosso. Trocar por selos ficticios/texto e manter so com aviso de ficcao inequivoco. Resolucao efetiva ~117 ppi no tamanho final (alvo 300): ampliar ~2.6x."
+27;recto (direita);26-27;Quadrinho;Cofre vermelho (arte);arte;page-17.jpg;115;2.6;"Preco baked na arte (""TIER 1: $297"") vai envelhecer e soa como oferta: confirmar se fica. Valores 12% vs 4,25% / $7,750 precisam de nota de valores ilustrativos. Resolucao efetiva ~115 ppi no tamanho final (alvo 300): ampliar ~2.6x."
+28;verso (esquerda);28-29;Quadrinho;Passalacqua (arte);arte;page-18.jpg;120;2.5;Marca d'agua em estrela (Gemini) visivel no canto inferior direito: remover/regenerar. Resolucao efetiva ~120 ppi no tamanho final (alvo 300): ampliar ~2.5x.
+29;recto (direita);28-29;Quadrinho;Dialogo no lago (arte);arte;page-19.jpg;118;2.5;Marca d'agua em estrela (Gemini) visivel: remover/regenerar. Resolucao efetiva ~118 ppi no tamanho final (alvo 300): ampliar ~2.5x.
+30;verso (esquerda);30-31;Quadrinho;Brazil! (arte);arte;page-20.jpg;120;2.5;"""100% fixed income in 8 years"" (a 12,09% a.a. = ~149%): trocar por formulacao precisa (""fixed real rate + inflation"") e nota de valores ilustrativos. Marca d'agua em estrela visivel. Resolucao efetiva ~120 ppi no tamanho final (alvo 300): ampliar ~2.5x."
+31;recto (direita);30-31;Quadrinho;Cachimbo (arte);arte;page-21.jpg;113;2.7;"Texto em PORTUGUES embutido numa edicao em ingles (""PAGINA 6"", ""Esse olhar... de assassino"", ""Acende"") + marca d'agua em estrela (Gemini). Refazer lettering; revisar as demais paginas por restos de PT. Resolucao efetiva ~113 ppi no tamanho final (alvo 300): ampliar ~2.7x."
+32;verso (esquerda);32-33;Quadrinho;Mesa no lago (arte);arte;page-22.jpg;106;2.8;Marca d'agua em estrela (Gemini) visivel: remover/regenerar. Resolucao efetiva ~106 ppi no tamanho final (alvo 300): ampliar ~2.8x.
+33;recto (direita);32-33;Quadrinho;Mesa no lago (arte) (cont.);arte;page-22.jpg;106;2.8;Marca d'agua em estrela (Gemini) visivel: remover/regenerar. Resolucao efetiva ~106 ppi no tamanho final (alvo 300): ampliar ~2.8x.
+34;verso (esquerda);34-35;Quadrinho;YouTubers (arte);arte;page-23.jpg;113;2.7;Marca d'agua em estrela (Gemini) visivel: remover/regenerar. Resolucao efetiva ~113 ppi no tamanho final (alvo 300): ampliar ~2.7x.
+35;recto (direita);34-35;Quadrinho;YouTubers (arte) (cont.);arte;page-23.jpg;113;2.7;Marca d'agua em estrela (Gemini) visivel: remover/regenerar. Resolucao efetiva ~113 ppi no tamanho final (alvo 300): ampliar ~2.7x.
+36;verso (esquerda);36-37;Quadrinho;Aperto de mao (arte);arte;page-24.jpg;117;2.6;Marca d'agua em estrela (Gemini) visivel: remover/regenerar. Resolucao efetiva ~117 ppi no tamanho final (alvo 300): ampliar ~2.6x.
+37;recto (direita);36-37;Quadrinho;Respiro (paridade de espelho);novo;;;;Pagina extra para que o proximo espelho caia em verso/recto corretos. Usar citacao ou arte extra.
+38;verso (esquerda);38-39;Quadrinho;Execution confirmed (arte);arte;page-25.jpg;118;2.5;"Typo na arte: ""Stablized"". Lettering embutido. Resolucao efetiva ~118 ppi no tamanho final (alvo 300): ampliar ~2.5x."
+39;recto (direita);38-39;Quadrinho;Execution confirmed (arte) (cont.);arte;page-25.jpg;118;2.5;"Typo na arte: ""Stablized"". Lettering embutido. Resolucao efetiva ~118 ppi no tamanho final (alvo 300): ampliar ~2.5x."
+40;verso (esquerda);40-41;Quadrinho;4,25% x 12,09% (arte);arte;page-26.jpg;119;2.5;4,25% vs 12,09%: ok como ilustracao, com nota de valores ilustrativos e data-base. Resolucao efetiva ~119 ppi no tamanho final (alvo 300): ampliar ~2.5x.
+41;recto (direita);40-41;Prosa;Divisoria Herclestein Files (arte);arte;page-28.jpg;153;2.0;Divisoria da prosa. Marca d'agua em estrela pequena no canto inferior direito. Resolucao efetiva ~153 ppi no tamanho final (alvo 300): ampliar ~2.0x.
+42;verso (esquerda);42-43;Prosa;"Prosa ""what I was thinking"" (texto do vol01.html)";texto;;;;
+43;recto (direita);42-43;Prosa;"Prosa ""what I was thinking"" (texto do vol01.html)";texto;;;;
+44;verso (esquerda);44-45;Prosa;"Prosa ""what I was thinking"" (texto do vol01.html)";texto;;;;
+45;recto (direita);44-45;Prosa;"Prosa ""what I was thinking"" (texto do vol01.html)";texto;;;;
+46;verso (esquerda);46-47;Prosa;"Prosa ""what I was thinking"" (texto do vol01.html)";texto;;;;"Texto = versao do vol01.html (nao os JPG antigos 29-37). Pendente: revisao de EN nativo, tom/profanidade, ""cigar"" -> ""pipe"", Templarios, ""Royal family in RJ""."
+47;recto (direita);46-47;Glossario;Verso em branco;novo;;;;
+48;verso (esquerda);48-49;Glossario;Glossario (arte);arte;page-27.jpg;115;2.6;"Glossario: erro ""priod""; ""Risk-Premium"" repetido (2x); faltam cambio BRL/USD, duration, marcacao a mercado e tributacao. Resolucao efetiva ~115 ppi no tamanho final (alvo 300): ampliar ~2.6x."
+49;recto (direita);48-49;Glossario;Glossario (arte) (cont.);arte;page-27.jpg;115;2.6;"Glossario: erro ""priod""; ""Risk-Premium"" repetido (2x); faltam cambio BRL/USD, duration, marcacao a mercado e tributacao. Resolucao efetiva ~115 ppi no tamanho final (alvo 300): ampliar ~2.6x."
+50;verso (esquerda);50-51;Field Guide;Verso em branco;novo;;;;
+51;recto (direita);50-51;Field Guide;Field Guide - divisoria;novo;;;;
+52;verso (esquerda);52-53;Field Guide;Como funciona a NTN-B;novo;;;;
+53;recto (direita);52-53;Field Guide;O diferencial: 12,09% x 4,25%;novo;;;;
+54;verso (esquerda);54-55;Field Guide;Cambio BRL/USD;novo;;;;
+55;recto (direita);54-55;Field Guide;Marcacao a mercado e duration;novo;;;;
+56;verso (esquerda);56-57;Field Guide;Acesso para nao residentes (CMN 4.373);novo;;;;
+57;recto (direita);56-57;Field Guide;Riscos e avisos;novo;;;;
+58;verso (esquerda);58-59;Field Guide;Glossario ampliado + referencias;novo;;;;
+59;recto (direita);58-59;Dossie;Dossie: Solomon Von Herclestein;novo;;;;
+60;verso (esquerda);60-61;Dossie;Dossie: Valentim;novo;;;;
+61;recto (direita);60-61;Dossie;Dossie: Passalacqua / Lago de Como;novo;;;;
+62;verso (esquerda);62-63;Dossie;Dossie: Torre Raphaella / Sao Paulo;novo;;;;
+63;recto (direita);62-63;Galeria;Galeria 1/12;novo;;;;
+64;verso (esquerda);64-65;Galeria;Galeria 2/12;novo;;;;
+65;recto (direita);64-65;Galeria;Galeria 3/12;novo;;;;
+66;verso (esquerda);66-67;Galeria;Galeria 4/12;novo;;;;
+67;recto (direita);66-67;Galeria;Galeria 5/12;novo;;;;
+68;verso (esquerda);68-69;Galeria;Galeria 6/12;novo;;;;
+69;recto (direita);68-69;Galeria;Galeria 7/12;novo;;;;
+70;verso (esquerda);70-71;Galeria;Galeria 8/12;novo;;;;
+71;recto (direita);70-71;Galeria;Galeria 9/12;novo;;;;
+72;verso (esquerda);72-73;Galeria;Galeria 10/12;novo;;;;
+73;recto (direita);72-73;Galeria;Galeria 11/12;novo;;;;
+74;verso (esquerda);74-75;Galeria;Galeria 12/12;novo;;;;
+75;recto (direita);74-75;Pos-textuais;Nota do autor (arte);arte;page-38.jpg;132;2.3;"Nota do autor (arte existente, 992x1404): texto afirma ""documents real operational structures"", ""Cardinal Protocol exists"", ""methods are legal and auditable"" - reescrever com aviso de ficcao. Reaproveitar o visual. Resolucao efetiva ~132 ppi no tamanho final (alvo 300): ampliar ~2.3x."
+76;verso (esquerda);76-77;Pos-textuais;Sobre o autor;novo;;;;
+77;recto (direita);76-77;Pos-textuais;Proximo volume (texto do vol01.html);texto;;;;"Trocar ""DM KEYWORD / COMING SOON"" por QR code; evitar ""em breve"" sem data."
+78;verso (esquerda);78-79;Pos-textuais;Onde continuar (QRs);novo;;;;
+79;recto (direita);78-79;Pos-textuais;Fecho / colofao (texto do vol01.html);texto;;;;"Contem ""COMPLIANCE: GREEN"" e ""YIELD 12.09%"": manter so com aviso de ficcao/valores ilustrativos."
+80;verso (esquerda);80;Pos-textuais;Verso final em branco;novo;;;;
