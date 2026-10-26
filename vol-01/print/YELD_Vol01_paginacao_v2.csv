@@ -1,0 +1,55 @@
+﻿pagina;lado;secao;item;status;fonte_arte;ppi;ampliar_x;pendencia
+1;recto;Pré-textuais;Capa — frente (A01);arte;;;;
+2;verso;Pré-textuais;Verso da capa (branco);novo;;;;
+3;recto;Pré-textuais;Falsa folha de rosto;novo;;;;
+4;verso;Pré-textuais;Verso em branco;novo;;;;
+5;recto;Pré-textuais;Folha de rosto;novo;;;;"Fixar título único: ""Chronicles of the Financial Market"" (capa) vs ""Chronicles of Financial Markets"" (site)."
+6;verso;Pré-textuais;Créditos + aviso ficção;novo;;;;RASCUNHO — revisar com advogado. Preencher: ISBN (CBL), editor/CNPJ, ficha catalográfica.
+7;recto;Pré-textuais;Dedicatória;novo;;;;Preencher antes da impressão.
+8;verso;Pré-textuais;Verso da dedicatória;novo;;;;
+9;recto;Quadrinho;Pagina-manifesto;arte;page-02.jpg;117;2.6;"Manifesto: ""this is documentation / the character exists / numbers are verified"" contradiz aviso de ficcao. Reescrever. Resolução efetiva ~117 ppi (alvo 300): ampliar ~2.6×."
+10;verso;Quadrinho;Silhueta / tela;arte;page-03.jpg;151;2.0;Resolução efetiva ~151 ppi (alvo 300): ampliar ~2.0×.
+11;recto;Quadrinho;Credenciais;arte;page-04.jpg;150;2.0;"Logos UNODC/Interpol/ANBIMA/ANCORD + ""VERIFICATION OK"": trocar por texto ou selos fictícios. Resolução efetiva ~150 ppi (alvo 300): ampliar ~2.0×."
+12;verso;Quadrinho;Accessing file;arte;page-05.jpg;150;2.0;Resolução efetiva ~150 ppi (alvo 300): ampliar ~2.0×.
+13;recto;Quadrinho;Retrato Solomon;arte;page-06.jpg;146;2.1;Resolução efetiva ~146 ppi (alvo 300): ampliar ~2.1×.
+14;verso;Quadrinho;"Olho — ""it found you""";arte;page-07.jpg;112;2.7;Resolução efetiva ~112 ppi (alvo 300): ampliar ~2.7×.
+15;recto;Quadrinho;"Olho — ""it found you"" (cont.)";arte;page-07.jpg;112;2.7;Resolução efetiva ~112 ppi (alvo 300): ampliar ~2.7×.
+16;verso;Quadrinho;Sao Paulo 2049;arte;page-08.jpg;154;1.9;"""Sao Paulo, 2049"" sem til, ano diverge da historia (2026). Lettering embutido. Resolução efetiva ~154 ppi (alvo 300): ampliar ~1.9×."
+17;recto;Quadrinho;Respiro (paridade de espelho);novo;;;;Página extra de paridade. Substituir por arte avulsa se disponível.
+18;verso;Quadrinho;Torre Raphaella (triptico);arte;page-09.jpg;139;2.2;Resolução efetiva ~139 ppi (alvo 300): ampliar ~2.2×.
+19;recto;Quadrinho;Torre Raphaella (triptico) (cont.);arte;page-09.jpg;139;2.2;Resolução efetiva ~139 ppi (alvo 300): ampliar ~2.2×.
+20;verso;Quadrinho;Retorno da Europa;arte;page-10.jpg;110;2.7;Resolução efetiva ~110 ppi (alvo 300): ampliar ~2.7×.
+21;recto;Quadrinho;Retorno da Europa (cont.);arte;page-10.jpg;110;2.7;Resolução efetiva ~110 ppi (alvo 300): ampliar ~2.7×.
+22;verso;Quadrinho;Accessing archive;arte;page-11.jpg;154;1.9;Resolução efetiva ~154 ppi (alvo 300): ampliar ~1.9×.
+23;recto;Quadrinho;Mapa-mundi / piano;arte;page-12.jpg;117;2.6;Resolução efetiva ~117 ppi (alvo 300): ampliar ~2.6×.
+24;verso;Quadrinho;Voz do pai;arte;page-13.jpg;149;2.0;Resolução efetiva ~149 ppi (alvo 300): ampliar ~2.0×.
+25;recto;Quadrinho;Respiro (paridade de espelho);novo;;;;Página extra de paridade. Substituir por arte avulsa se disponível.
+26;verso;Quadrinho;Shadow capital networks;arte;page-14.jpg;145;2.1;Resolução efetiva ~145 ppi (alvo 300): ampliar ~2.1×.
+27;recto;Quadrinho;Shadow capital networks (cont.);arte;page-14.jpg;145;2.1;Resolução efetiva ~145 ppi (alvo 300): ampliar ~2.1×.
+28;verso;Quadrinho;Sovereign bond allocation;arte;page-15.jpg;118;2.5;Resolução efetiva ~118 ppi (alvo 300): ampliar ~2.5×.
+29;recto;Quadrinho;Sovereign bond allocation (cont.);arte;page-15.jpg;118;2.5;Resolução efetiva ~118 ppi (alvo 300): ampliar ~2.5×.
+30;verso;Quadrinho;Compliance green;arte;page-16.jpg;113;2.7;"Selos CVM/BACEN + ""COMPLIANCE: GREEN"": so com aviso de ficcao inequivoco. Resolução efetiva ~113 ppi (alvo 300): ampliar ~2.7×."
+31;recto;Quadrinho;Cofre / tier;arte;page-17.jpg;110;2.7;"""TIER 1: $297"" baked: vai envelhecer. Confirmar se fica. Resolução efetiva ~110 ppi (alvo 300): ampliar ~2.7×."
+32;verso;Quadrinho;Passalacqua;arte;page-18.jpg;115;2.6;Marca d'agua Gemini (estrela) visivel. Regenerar. Resolução efetiva ~115 ppi (alvo 300): ampliar ~2.6×.
+33;recto;Quadrinho;Dialogo no lago;arte;page-19.jpg;113;2.7;Marca d'agua Gemini visivel. Regenerar. Resolução efetiva ~113 ppi (alvo 300): ampliar ~2.7×.
+34;verso;Quadrinho;Brazil!;arte;page-20.jpg;115;2.6;"""100% fixed income in 8 years"" impreciso (12,09% a.a. = ~149%). Reformular + nota valores ilustrativos. Gemini watermark. Resolução efetiva ~115 ppi (alvo 300): ampliar ~2.6×."
+35;recto;Quadrinho;Cachimbo;arte;page-21.jpg;108;2.8;"Texto em PORTUGUES embutido (""PAGINA 6"", ""Esse olhar... de assassino"", ""Acende"") em edicao em ingles. Refazer lettering. Gemini watermark. Resolução efetiva ~108 ppi (alvo 300): ampliar ~2.8×."
+36;verso;Quadrinho;Mesa no lago;arte;page-22.jpg;102;2.9;Gemini watermark visivel. Regenerar. Resolução efetiva ~102 ppi (alvo 300): ampliar ~2.9×.
+37;recto;Quadrinho;Mesa no lago (cont.);arte;page-22.jpg;102;2.9;Gemini watermark visivel. Regenerar. Resolução efetiva ~102 ppi (alvo 300): ampliar ~2.9×.
+38;verso;Quadrinho;YouTubers;arte;page-23.jpg;109;2.8;Gemini watermark visivel. Regenerar. Resolução efetiva ~109 ppi (alvo 300): ampliar ~2.8×.
+39;recto;Quadrinho;YouTubers (cont.);arte;page-23.jpg;109;2.8;Gemini watermark visivel. Regenerar. Resolução efetiva ~109 ppi (alvo 300): ampliar ~2.8×.
+40;verso;Quadrinho;Aperto de mao;arte;page-24.jpg;113;2.7;Gemini watermark visivel. Regenerar. Resolução efetiva ~113 ppi (alvo 300): ampliar ~2.7×.
+41;recto;Quadrinho;Respiro (paridade de espelho);novo;;;;Página extra de paridade. Substituir por arte avulsa se disponível.
+42;verso;Quadrinho;Execution confirmed;arte;page-25.jpg;113;2.7;"Typo ""Stablized"" embutido na arte. Resolução efetiva ~113 ppi (alvo 300): ampliar ~2.7×."
+43;recto;Quadrinho;Execution confirmed (cont.);arte;page-25.jpg;113;2.7;"Typo ""Stablized"" embutido na arte. Resolução efetiva ~113 ppi (alvo 300): ampliar ~2.7×."
+44;verso;Quadrinho;4,25% x 12,09%;arte;page-26.jpg;115;2.6;Resolução efetiva ~115 ppi (alvo 300): ampliar ~2.6×.
+45;recto;Quadrinho;Respiro (paridade de espelho);novo;;;;Página extra de paridade. Substituir por arte avulsa se disponível.
+46;verso;Quadrinho;Glossario;arte;page-27.jpg;111;2.7;"Glossario: typo ""priod""; ""Risk-Premium"" duplicado; faltam BRL/USD, duration, marcacao a mercado, tributacao. Resolução efetiva ~111 ppi (alvo 300): ampliar ~2.7×."
+47;recto;Quadrinho;Glossario (cont.);arte;page-27.jpg;111;2.7;"Glossario: typo ""priod""; ""Risk-Premium"" duplicado; faltam BRL/USD, duration, marcacao a mercado, tributacao. Resolução efetiva ~111 ppi (alvo 300): ampliar ~2.7×."
+48;verso;Quadrinho;Verso em branco;novo;;;;
+49;recto;Pós-textuais;Nota do autor (A38);arte;;;;"Nota do autor: reescrever para alinhar com aviso de ficcao (atualmente afirma ""structures are real"", ""compliance green"")."
+50;verso;Pós-textuais;Sobre o autor;novo;;;;Bio curta + foto. Alinhar credenciais já decididas.
+51;recto;Pós-textuais;Vol. 2 — The Network;novo;;;;"Substituir ""DM keyword"" por QR code antes da impressão."
+52;verso;Pós-textuais;Fecho / colofão;novo;;;;"""COMPLIANCE: GREEN"" e ""YIELD 12.09%"" embutidos: manter só com aviso de ficção inequívoco."
+53;recto;Pós-textuais;Verso em branco;novo;;;;
+54;verso;Pós-textuais;Contra-capa (placeholder);novo;;;;Preencher: blurb, ISBN, QR URL, nota do autor. Arquivo de impressão separado do miolo.
