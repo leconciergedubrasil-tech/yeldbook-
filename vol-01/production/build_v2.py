@@ -125,8 +125,7 @@ def ppi_color(p):
 
 # ── text helpers ───────────────────────────────────────────────────────
 COPY_DRAFT = (
-    '<b>[RASCUNHO — revisar com advogado]</b> '
-    'This is a work of fiction. Characters, funds, structures, events and dialogue '
+        'This is a work of fiction. Characters, funds, structures, events and dialogue '
     'are products of the author\'s imagination. The market instruments mentioned '
     '(NTN-B, CMN Resolution 4.373 and others) are real; all figures are illustrative '
     'and rounded, refer to the stated base date where applicable, and are not an '
@@ -138,6 +137,31 @@ COPY_DRAFT = (
 # ── draw functions ─────────────────────────────────────────────────────
 def draw_blank(c, pg):
     fill_bg(c)
+    lbl = pg.get('label','')
+    if 'Verso da capa' in lbl:
+        # p2: pequena marca da série — discreta
+        c.setFont('Serif-I', 9); c.setFillColor(Color(.25,.25,.25))
+        c.drawCentredString(PW/2, PH*0.08, 'YELD · Chronicles of the Financial Market')
+    elif 'Verso em branco' in lbl and pg.get('sec')=='Pré-textuais':
+        # p4: epígrafe entre falsa folha e título
+        from reportlab.platypus import Paragraph
+        from reportlab.lib.styles import ParagraphStyle
+        from reportlab.lib.enums import TA_CENTER
+        st = ParagraphStyle('epi', fontName='Serif-I', fontSize=14,
+                             leading=22, textColor=Color(.70,.68,.62),
+                             alignment=TA_CENTER)
+        p = Paragraph('“The yield was always there.<br/>You simply didn’t have<br/>the right coordinates.”',
+                      st)
+        p.wrap(PW-8*cm, 200)
+        p.drawOn(c, 4*cm, PH*0.48)
+    elif 'Verso em branco' in lbl and pg.get('sec')=='Quadrinho':
+        # p48: fechamento do episódio
+        c.setFont('Mono', 8); c.setFillColor(Color(.35,.35,.35))
+        c.drawCentredString(PW/2, PH*0.52, '[ END OF EPISODE 1 ]')
+        c.setFont('Serif-I', 10); c.setFillColor(Color(.30,.30,.30))
+        c.drawCentredString(PW/2, PH*0.47, 'YELD · Vol. 02: The Network')
+        c.drawCentredString(PW/2, PH*0.43, 'Coming next.')
+
 
 def draw_capa(c, pg):
     """Pagina 1 = capa (frente). Full bleed, sem slug."""
@@ -145,9 +169,6 @@ def draw_capa(c, pg):
     n = 1; m = META[n]
     x, y, w, h, _ = fit_box(m['w'], m['h'], 0, 0, PW, PH)
     c.drawImage(ImageReader(src_path(n)), x, y, w, h)
-    # label de referencia (boneca apenas)
-    c.setFont('Sans', 6); c.setFillColor(GOLD)
-    c.drawCentredString(PW/2, 0.25*cm, 'CAPA DURA — FRENTE  (referência: arquivo de impressão separado)')
 
 def draw_halftitle(c, pg):
     fill_bg(c)
@@ -179,7 +200,7 @@ def draw_copyright(c, pg):
         ('First edition — [mês/ano a definir]', st),
         ('[ISBN — solicitar à CBL — capa dura]  ·  [Editor/CNPJ a definir]  ·  [Impresso em …]', stg),
         ('[Ficha catalográfica — a solicitar]', stg),
-        (COPY_DRAFT, S('cpd', fontSize=8.5, leading=12, textColor=AMBER)),
+        (COPY_DRAFT, S('cpd', fontSize=8.5, leading=12, textColor=CREAM)),
     ]:
         p = para(t, s_, w); y -= p.height; p.drawOn(c, x, y); y -= 9
 
@@ -235,27 +256,52 @@ def draw_nota_autor(c, pg):
     c.drawImage(ImageReader(src_path(n)), x, y, w, h)
 
 def draw_sobre_autor(c, pg):
-    fill_bg(c, col=Color(0.07,0.07,0.075))
-    c.setStrokeColor(GOLD); c.setLineWidth(0.8); c.setDash(5,4)
-    c.rect(1.4*cm, 1.8*cm, PW-2.8*cm, PH-3.6*cm, stroke=1, fill=0); c.setDash()
-    c.setFont('Sans-B', 8); c.setFillColor(RED)
-    c.drawString(2.0*cm, PH-2.4*cm, 'A PRODUZIR')
-    c.setFont('Serif-B', 18); c.setFillColor(GOLD)
-    c.drawCentredString(PW/2, PH*0.62, 'Sobre o Autor')
-    st = S('sa', fontName='Sans', fontSize=9, leading=13, textColor=GREY,
-           alignment=TA_CENTER)
-    for t in ['Bio curta — alinhar credenciais já decididas.',
-              'Foto (alta resolução, CMYK).']:
-        p = para('· '+t, st, PW-5*cm)
-        c.saveState()
-        c.translate(2.5*cm, PH*0.55)
-        p.drawOn(c, 0, -st.leading*(list(['· '+t]).index('· '+t)+1)*2)
-        c.restoreState()
-    # simple bullets
-    y = PH*0.56
-    for b in ['· Bio curta — alinhar credenciais já decididas.',
-              '· Foto (alta resolução, CMYK).']:
-        p = para(b, st, PW-5*cm); y -= p.height+4; p.drawOn(c, 2.5*cm, y)
+    fill_bg(c)
+    # FOTO — placeholder (substituir por JPEG 300 DPI, CMYK)
+    fw, fh = 5.0*cm, 5.0*cm
+    fx = PW/2 - fw/2; fy = PH - 4.5*cm - fh
+    c.setStrokeColor(GOLD); c.setLineWidth(0.5); c.setDash(3,2)
+    c.rect(fx, fy, fw, fh, stroke=1, fill=0); c.setDash()
+    c.setFont('Sans', 7); c.setFillColor(GREY)
+    c.drawCentredString(PW/2, fy-0.5*cm, '[FOTO — inserir antes da impressão]')
+
+    # NOME
+    c.setFont('Serif-B', 16); c.setFillColor(GOLD)
+    c.drawCentredString(PW/2, fy - 1.5*cm, 'Solomon Von Herclestein')
+
+    c.setStrokeColor(GOLD); c.setLineWidth(0.5)
+    c.line(PW*0.3, fy-1.9*cm, PW*0.7, fy-1.9*cm)
+
+    # BIO
+    from reportlab.platypus import Paragraph
+    from reportlab.lib.styles import ParagraphStyle
+    from reportlab.lib.enums import TA_LEFT
+    bio = (
+        'Private banker and macroeconomic analyst based in São Paulo. '
+        'More than twenty years inside the Brazilian financial market.<br/><br/>'
+        'Holder of 141 financial certifications across ANBIMA, ANCORD, '
+        'UNODC / United Nations, Interpol, Harvard University, '
+        'Yale University, and Università Bocconi — a curriculum built as a '
+        'working toolkit for one of the most structurally complex fixed income '
+        'markets in the world.<br/><br/>'
+        'His practice centres on sovereign debt and inflation-linked instruments '
+        '(NTN-B / IMA-B5), structured credit, treasury operations, '
+        'and foreign exchange risk architecture. He founded Cardinal Protocol '
+        'to give qualified international investors access to the yield differential '
+        'that most foreign allocators systematically misprice.<br/><br/>'
+        'Since 2018 he has contributed macroeconomic and fixed income analysis '
+        'to Investing.com. He hosts <i>AVVISI — Financial Intelligence Podcast</i> '
+        'and publishes at solomonvonherclestein.substack.com.<br/><br/>'
+        'He works exclusively with ultra-high-net-worth individuals, family '
+        'offices, institutional treasury departments, and qualified '
+        'international investors.<br/><br/>'
+        '<i>YELD: Chronicles of the Financial Market</i> is his first graphic '
+        'novel. Volume 2 follows.'
+    )
+    st = ParagraphStyle('bio', fontName='Serif', fontSize=9.5, leading=15,
+                        textColor=Color(.82,.80,.74), alignment=TA_LEFT)
+    p = Paragraph(bio, st); p.wrap(PW-5*cm, 9999)
+    p.drawOn(c, 2.5*cm, fy - 2.3*cm - p.height)
 
 def draw_teaser(c, pg):
     fill_bg(c)
