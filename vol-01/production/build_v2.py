@@ -38,7 +38,7 @@ pdfmetrics.registerFontFamily('Serif', normal='Serif', bold='Serif-B',
                                italic='Serif-I', boldItalic='Serif-BI')
 
 # ── constants ──────────────────────────────────────────────────────────
-PW, PH   = 21 * cm, 28 * cm
+PW, PH   = 20.5 * cm, 27.5 * cm
 SLUG_H   = 0.55 * cm
 STRIP    = 3.2 * cm       # caption strip in spreads PDF
 
