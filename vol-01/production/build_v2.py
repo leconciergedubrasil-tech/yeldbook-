@@ -38,9 +38,45 @@ pdfmetrics.registerFontFamily('Serif', normal='Serif', bold='Serif-B',
                                italic='Serif-I', boldItalic='Serif-BI')
 
 # ── constants ──────────────────────────────────────────────────────────
-PW, PH   = 20.5 * cm, 27.5 * cm
-SLUG_H   = 0.55 * cm
+# Gabarito gráfica: canvas = trim + sangria
+W_TRIM, H_TRIM = 20.5 * cm, 27.5 * cm   # 205 x 275 mm
+BLEED_MM = 0.25 * cm                      # 2,5 mm sangria
+SAFE_MM  = 0.5  * cm                      # 5,0 mm safe zone
+PW = W_TRIM + 2 * BLEED_MM               # 210 mm canvas
+PH = H_TRIM + 2 * BLEED_MM               # 280 mm canvas
+SLUG_H   = 0.0 * cm   # no slug bar — guides overlaid instead
 STRIP    = 3.2 * cm       # caption strip in spreads PDF
+
+# ── production guides (trim + safe zone) ──────────────────────────
+_GRN  = Color(.1, .70, .30)    # trim / corte
+_RED  = Color(.85, .15, .15)   # safe zone
+_LBLU = Color(.2, .4, .85)     # sangria label
+def draw_guides(c):
+    """Overlay trim mark and safe zone on every page — matches gráfica gabarito."""
+    # trim line (green) — corte final
+    c.setStrokeColor(_GRN); c.setLineWidth(0.35); c.setDash(4, 3)
+    c.rect(BLEED_MM, BLEED_MM, W_TRIM, H_TRIM, stroke=1, fill=0)
+    # safe zone (red) — 5mm inside trim
+    c.setStrokeColor(_RED); c.setLineWidth(0.25); c.setDash(3, 4)
+    c.rect(BLEED_MM + SAFE_MM, BLEED_MM + SAFE_MM,
+           W_TRIM - 2*SAFE_MM, H_TRIM - 2*SAFE_MM, stroke=1, fill=0)
+    c.setDash()
+    # corner tick marks (crop marks style)
+    TL = 0.4 * cm  # tick length
+    c.setStrokeColor(_GRN); c.setLineWidth(0.3)
+    for x in (BLEED_MM, BLEED_MM + W_TRIM):
+        for y in (BLEED_MM, BLEED_MM + H_TRIM):
+            # horizontal tick
+            dx = -TL if x == BLEED_MM else TL
+            c.line(x, y, x - dx, y)
+            # vertical tick
+            dy = -TL if y == BLEED_MM else TL
+            c.line(x, y, x, y - dy)
+    # folio (page number) — bottom centre, inside safe zone
+    n = c._pageNumber
+    c.setFont('Sans', 5); c.setFillColor(Color(.4, .4, .4))
+    c.drawCentredString(PW/2, BLEED_MM + 0.3*cm, str(n))
+
 
 BG     = Color(0.035, 0.035, 0.035)
 CREAM  = Color(0.88,  0.86,  0.80)
@@ -173,27 +209,28 @@ def draw_capa(c, pg):
 def draw_halftitle(c, pg):
     fill_bg(c)
     c.setFillColor(GOLD); c.setFont('Serif-B', 44)
-    c.drawCentredString(PW/2, PH*0.55, 'Y E L D')
+    c.drawCentredString(PW/2, BLEED_MM + H_TRIM*0.53, 'Y E L D')
 
 def draw_title(c, pg):
     fill_bg(c)
+    T = BLEED_MM  # text baseline reference
     c.setFillColor(GOLD); c.setFont('Serif-B', 60)
-    c.drawCentredString(PW/2, PH*0.64, 'Y E L D')
+    c.drawCentredString(PW/2, T + H_TRIM*0.62, 'Y E L D')
     c.setStrokeColor(GOLD); c.setLineWidth(0.6)
-    c.line(PW*0.3, PH*0.615, PW*0.7, PH*0.615)
+    c.line(PW*0.3, T+H_TRIM*0.595, PW*0.7, T+H_TRIM*0.595)
     c.setFillColor(CREAM); c.setFont('Serif-I', 17)
-    c.drawCentredString(PW/2, PH*0.58, 'Chronicles of the Financial Market')
+    c.drawCentredString(PW/2, T+H_TRIM*0.555, 'Chronicles of the Financial Market')
     c.setFont('Sans', 8.5); c.setFillColor(GREY)
-    c.drawCentredString(PW/2, PH*0.54, 'VOLUME 01  ·  THE RETURN')
+    c.drawCentredString(PW/2, T+H_TRIM*0.515, 'VOLUME 01  ·  THE RETURN')
     c.setFillColor(CREAM); c.setFont('Serif-B', 15)
-    c.drawCentredString(PW/2, PH*0.16, 'SOLOMON VON HERCLESTEIN')
+    c.drawCentredString(PW/2, T+H_TRIM*0.13, 'SOLOMON VON HERCLESTEIN')
 
 def draw_copyright(c, pg):
     fill_bg(c)
-    x, w = 2.4*cm, PW-5.0*cm
+    x, w = BLEED_MM+2.2*cm, PW-BLEED_MM*2-4.8*cm
     st  = S('cp', fontSize=8.5, leading=12, textColor=CREAM)
     stg = S('cpg', fontSize=8.5, leading=12, textColor=GREY)
-    y = PH-3.0*cm
+    y = PH-BLEED_MM-2.8*cm
     for t, s_ in [
         ('<b>YELD: Chronicles of the Financial Market</b> — Volume 01: The Return', st),
         ('© 2026 Solomon Von Herclestein. All rights reserved.', st),
@@ -481,10 +518,11 @@ def slug(c, p, x0=0):
 # ── render single ──────────────────────────────────────────────────────
 def render_single(path, P):
     c = canvas.Canvas(path, pagesize=(PW, PH))
-    c.setTitle('YELD Vol.01 — boneca 21×28 cm v2')
+    c.setTitle('YELD Vol.01 — boneca 20,5×27,5cm + sangria 2,5mm')
     c.setAuthor('Solomon Von Herclestein')
     for p in P:
         c.saveState(); p['fn'](c, p); c.restoreState()
+        draw_guides(c)
         if p['kind'] not in ('capa',):
             slug(c, p)
         c.showPage()
@@ -507,6 +545,7 @@ def draw_into(c, p, x0, y0):
     c.saveState(); c.translate(x0, y0)
     pth = c.beginPath(); pth.rect(0,0,PW,PH); c.clipPath(pth, stroke=0, fill=0)
     p['fn'](c, p)
+    draw_guides(c)
     if p['kind'] not in ('capa',): slug(c, p)
     c.restoreState()
 
