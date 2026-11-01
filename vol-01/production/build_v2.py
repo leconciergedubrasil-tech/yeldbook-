@@ -101,8 +101,8 @@ for n in list(range(1, 29)) + [38]:
 
 # issues known from audit
 NOTES = {
-    2:  'Manifesto: "this is documentation / the character exists / numbers are verified" contradiz aviso de ficcao. Reescrever.',
-    4:  'Logos UNODC/Interpol/ANBIMA/ANCORD + "VERIFICATION OK": trocar por texto ou selos fictícios.',
+    2:  '',  # user: revisado
+    4:  'Logos UNODC/Interpol/ANBIMA/ANCORD: confirmar uso dos emblemas com advogado.',
     8:  '"Sao Paulo, 2049" sem til, ano diverge da historia (2026). Lettering embutido.',
     16: 'Selos CVM/BACEN + "COMPLIANCE: GREEN": so com aviso de ficcao inequivoco.',
     17: '"TIER 1: $297" baked: vai envelhecer. Confirmar se fica.',
@@ -347,17 +347,13 @@ def draw_teaser(c, pg):
         ('COMING NEXT',                     ctr(fontName='Mono',   fontSize=8,  textColor=GREY)),
         ('Volume 2: The Network',           ctr(fontName='Serif',  fontSize=28, leading=34, textColor=CREAM)),
         ('THE OFFSHORE STRUCTURE',          ctr(fontName='Mono',   fontSize=9,  textColor=GOLD)),
-        ('DM KEYWORD: CARDINAL<br/>TO BE NOTIFIED FIRST',
-                                            ctr(fontName='Mono',   fontSize=10, leading=16, textColor=GREEN)),
     ]
-    y = PH*0.68
+    y = BLEED_MM + H_TRIM*0.68
     for t, st in items:
         p = para(t, st, PW-6*cm); y -= p.height; p.drawOn(c, 3*cm, y); y -= 14
-    # QR placeholder
-    c.setStrokeColor(GREEN); c.setDash(3,3)
-    c.rect(PW/2-1.6*cm, y-3.8*cm, 3.2*cm, 3.2*cm, stroke=1, fill=0); c.setDash()
-    c.setFont('Sans', 7); c.setFillColor(GREY)
-    c.drawCentredString(PW/2, y-4.3*cm, '[QR CODE — lista Vol. 2]')
+    # sem QR para impressão de teste — domínio em registro
+    c.setFont('Mono', 7); c.setFillColor(Color(.35,.35,.35))
+    c.drawCentredString(PW/2, y - 2*cm, 'yeldchronicles.com')
 
 def draw_contracapa(c, pg):
     """Contra-capa — placeholder."""
@@ -448,7 +444,7 @@ def build_pages():
     add(kind='text',  fn=draw_title,       sec='Pré-textuais', label='Folha de rosto',           status='novo',
         note='Fixar título único: "Chronicles of the Financial Market" (capa) vs "Chronicles of Financial Markets" (site).')
     add(kind='text',  fn=draw_copyright,   sec='Pré-textuais', label='Créditos + aviso ficção',  status='novo',
-        note='RASCUNHO — revisar com advogado. Preencher: ISBN (CBL), editor/CNPJ, ficha catalográfica.')
+        note='Preencher antes da impressão: ISBN (CBL), editor/CNPJ, ficha catalográfica.')
     add(kind='text',  fn=draw_dedicatoria, sec='Pré-textuais', label='Dedicatória',              status='novo',
         note='Preencher antes da impressão.')
     add(kind='blank', fn=draw_blank,       sec='Pré-textuais', label='Verso da dedicatória',     status='novo')
@@ -480,14 +476,14 @@ def build_pages():
     add(kind='art',  fn=draw_nota_autor,  sec='Pós-textuais', label='Nota do autor (A38)',   status='arte',
         note=NOTES[38])
     add(kind='text', fn=draw_sobre_autor, sec='Pós-textuais', label='Sobre o autor',         status='novo',
-        note='Bio curta + foto. Alinhar credenciais já decididas.')
+        note='Bio definitiva a inserir. Sem foto nesta edição.')
     add(kind='text', fn=draw_teaser,      sec='Pós-textuais', label='Vol. 2 — The Network',  status='novo',
         note='Substituir "DM keyword" por QR code antes da impressão.')
     add(kind='text', fn=draw_end,         sec='Pós-textuais', label='Fecho / colofão',       status='novo',
         note='"COMPLIANCE: GREEN" e "YIELD 12.09%" embutidos: manter só com aviso de ficção inequívoco.')
     add(kind='blank', fn=draw_blank,      sec='Pós-textuais', label='Verso em branco',       status='novo')
     add(kind='capa', fn=draw_contracapa,  sec='Pós-textuais', label='Contra-capa (placeholder)', status='novo',
-        note='Preencher: blurb, ISBN, QR URL, nota do autor. Arquivo de impressão separado do miolo.')
+        note='Preencher antes da impressão: blurb, ISBN e QR URL.')
 
     # ── garante número par ──────────────────────────────────────────
     if len(P) % 2 == 1:
