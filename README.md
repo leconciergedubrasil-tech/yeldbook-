@@ -5,6 +5,12 @@
 
 ---
 
+## Repositórios relacionados
+
+> **Aviso — repositório de redundância do site:** [`leconciergedubrasil-tech/yeld-site`](https://github.com/leconciergedubrasil-tech/yeld-site) é um espelho público do site (HTML, páginas, `hero.mp4`, sitemap). Ele **não tem R2 nem PDFs**: os PDFs (digital e impressão) ficam só aqui, no `yeldbook-`. Este repositório é a fonte dos PDFs e dos arquivos de produção; ao atualizar o site, mantenha os dois sincronizados.
+
+---
+
 ## What is YELD
 
 **YELD** is the world's first **Finance Noir** graphic novel series.
