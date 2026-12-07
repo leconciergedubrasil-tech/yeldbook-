@@ -142,3 +142,12 @@ This is a work of fiction. Characters, funds, investment structures, events and 
 ---
 
 © 2026 Solomon Von Herclestein. All rights reserved.
+---
+
+## Acesso ao acervo (Worker + R2)
+
+- **Página inicial:** https://yeldbook-pdf-solomon-2026.leconciergedubrasil.workers.dev/
+- **Lista de arquivos:** https://yeldbook-pdf-solomon-2026.leconciergedubrasil.workers.dev/repo
+- **PDF digital (Vol. 01):** https://yeldbook-pdf-solomon-2026.leconciergedubrasil.workers.dev/pdf/vol-01/web/YELD_Vol01_digital.pdf
+
+Os PDFs de impressão (boneca, gabarito, 10x15) ficam no bucket privado `yeld-book` e **não** são servidos pelo Worker. O bucket é um espelho do repositório; o Worker expõe apenas o PDF digital via allowlist.
